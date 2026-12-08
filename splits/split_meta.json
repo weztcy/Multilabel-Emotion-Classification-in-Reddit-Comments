@@ -1,0 +1,55 @@
+{
+  "seed": 42,
+  "split_identity": "18996e2aed5ac992",
+  "subset_spec": {
+    "smoke": false,
+    "max_train_rows": null,
+    "max_val_rows": null,
+    "max_test_rows": null
+  },
+  "dataset_revision": "add492243ff905527e67aeb8b80c082af02207c3",
+  "label_names": [
+    "admiration",
+    "amusement",
+    "anger",
+    "annoyance",
+    "approval",
+    "caring",
+    "confusion",
+    "curiosity",
+    "desire",
+    "disappointment",
+    "disapproval",
+    "disgust",
+    "embarrassment",
+    "excitement",
+    "fear",
+    "gratitude",
+    "grief",
+    "joy",
+    "love",
+    "nervousness",
+    "optimism",
+    "pride",
+    "realization",
+    "relief",
+    "remorse",
+    "sadness",
+    "surprise",
+    "neutral"
+  ],
+  "final_sizes": {
+    "train": 43166,
+    "validation": 5414,
+    "test": 5427
+  },
+  "rare_labels": [
+    "embarrassment",
+    "grief",
+    "nervousness",
+    "pride",
+    "relief"
+  ],
+  "zero_positive_train_labels": [],
+  "assignments_file": "splits/assignments.jsonl"
+}

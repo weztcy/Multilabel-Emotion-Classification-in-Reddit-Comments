@@ -1,0 +1,23 @@
+{
+  "spec": {
+    "repo": "google-research-datasets/go_emotions",
+    "config": "simplified",
+    "folder": "05_emotions",
+    "splits": [
+      "train",
+      "validation",
+      "test"
+    ],
+    "columns": [
+      "text",
+      "labels"
+    ]
+  },
+  "revision": "add492243ff905527e67aeb8b80c082af02207c3",
+  "rows": {
+    "train": 43410,
+    "validation": 5426,
+    "test": 5427
+  },
+  "downloaded_at_utc": "2026-12-04T01:58:48.866441+00:00"
+}
